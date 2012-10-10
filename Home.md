@@ -13,7 +13,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 
 * Group id: com.fasterxml.jackson.datatype
-* Artifact id: jackson-datatype-guava
+* Artifact id: jackson-datatype-json-org
 
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 
