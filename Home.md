@@ -6,6 +6,8 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
+* [[2.9 (pr1) | http://FasterXML.github.com/jackson-datatype-json-org/javadoc/2.9.pr1/]]
+* [[2.8 | http://FasterXML.github.com/jackson-datatype-json-org/javadoc/2.8/]]
 * [[2.4 | http://FasterXML.github.com/jackson-datatype-json-org/javadoc/2.4.0/]]
 * [[2.1 | http://FasterXML.github.com/jackson-datatype-json-org/javadoc/2.1.0/]]
 
